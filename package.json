@@ -1,0 +1,38 @@
+{
+  "name": "nocturne-piano",
+  "version": "1.1.0",
+  "description": "Offline MIDI piano player and practice studio",
+  "author": "Nocturne",
+  "private": true,
+  "main": "desktop.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --x64"
+  },
+  "build": {
+    "appId": "studio.nocturne.piano",
+    "productName": "Nocturne",
+    "files": [
+      "desktop.cjs",
+      "preload.cjs",
+      "index.html",
+      "style.css",
+      "settings.js",
+      "practice.js",
+      "app.js",
+      "vendor/**/*",
+      "updates.cjs"
+    ],
+    "win": {
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "Nocturne.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0"
+  },
+  "repository": "https://github.com/thegoatasf/nocturne-piano"
+}
