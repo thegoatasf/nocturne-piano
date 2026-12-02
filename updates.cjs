@@ -10,7 +10,8 @@ function versionParts(value) {
   return match && match.slice(1).map(BigInt);
 }
 async function availableUpdate(installed, fetchRelease = fetch) {
-  const current = versionParts(installed);
+  const build = /^v?(\d+\.\d+\.\d+)(?:-([0-9A-Za-z.-]+))?(?:\+[0-9A-Za-z.-]+)?$/.exec(installed);
+  const current = build && versionParts(build[1]);
   if (!current) return null;
   const response = await fetchRelease(latest, {
     headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'Nocturne-Piano/' + installed },
@@ -21,7 +22,7 @@ async function availableUpdate(installed, fetchRelease = fetch) {
   const next = versionParts(release.tag_name);
   if (!next || release.draft || release.prerelease) return null;
   const difference = next.findIndex((n,i) => n !== current[i]);
-  if (difference < 0 || next[difference] < current[difference]) return null;
+  if (difference < 0 ? !build[2] : next[difference] < current[difference]) return null;
   if (!release.assets?.some(asset => asset.name === 'Nocturne.exe' && asset.state === 'uploaded')) return null;
   return { version: next.join('.'), url: releases + '/tag/' + encodeURIComponent(release.tag_name) };
 }

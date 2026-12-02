@@ -14,3 +14,48 @@
 footer{padding-top:10px}.practiceBar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 15px;padding:9px 0}.practiceBar label,.practiceBar output{font-size:12px;color:#cfc3d6}.practiceBar select,#filter{color:inherit;background:#211b26;border:1px solid #48384f;border-radius:6px;padding:4px 7px}.practiceBar select{max-width:210px}.practiceBar button{font-size:12px;padding:5px 9px}.practiceBar input{vertical-align:middle}#practiceTools summary{cursor:pointer;font-size:12px;color:#dcbbeb;width:max-content}#practiceTools{margin-bottom:8px}#score:not(:empty){font:12px Consolas,monospace;color:#e7c5f6;margin:6px 0 10px}#folderPath{overflow-wrap:anywhere}#filter{width:100%;margin:0 0 12px}#stage{min-height:180px}.left,.right{flex-wrap:wrap}
 @media(max-width:740px){.sub{display:none}header{gap:6px;padding:0 10px}.modes button{padding:6px 8px}.practiceBar{gap:5px 9px}.transport{flex-wrap:wrap}}
 #exercises{margin-top:18px;border-top:1px solid #392c40;padding-top:12px}#exercises summary{cursor:pointer;color:#ddc4ea}.drills{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.drills button{font-size:12px;padding:6px}
+[hidden]{display:none!important}header{height:62px;gap:15px}#songName{margin-right:auto;color:#b8adbf;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;font-size:13px}footer{padding:0 3% 16px}.sessionRow,.modeGroup,.toolsGroup,#partGroup,.feedbackRow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.sessionRow{padding:12px 0;border-bottom:1px solid #332a38;justify-content:space-between}.sessionRow .modes{margin:0;background:#110e16}.sessionRow .modes button[aria-pressed=true]{background:#44314e;color:#f6e4ff}.sessionRow label,#practiceTools summary{color:#cec4d4;font-size:12px}.modeGroup select{max-width:190px;padding:5px 6px;border:1px solid #423848;background:#211b27;border-radius:6px}.toolsGroup{gap:15px}.beatControl input{vertical-align:middle}#practiceTools{position:relative;margin:0}#practiceTools summary{padding:6px 10px;border:1px solid #423848;border-radius:7px}.loopPanel{position:absolute;right:0;bottom:calc(100% + 8px);width:232px;z-index:3;padding:15px;border:1px solid #514358;background:#211b26;box-shadow:0 10px 28px #0008;border-radius:10px;display:grid;gap:12px}.loopPanel output{font:12px Consolas,monospace;color:#ddc2eb}.loopPanel button,.feedbackRow button{font-size:12px;padding:5px 9px}.feedbackRow{gap:10px}.feedbackRow:not(:has(#score:empty)){padding-top:8px}#score:not(:empty){margin:0}#retryPhrase{color:#e3c7f0;border-color:#684774}.timeline{margin-top:12px}.transport{margin-top:10px}#releaseCue{position:absolute;bottom:38%;left:3%;display:grid;gap:5px;padding:8px 12px;background:#1a1421e6;color:#eeddf7;border:1px solid #4f395b;border-radius:8px;font-size:12px}#releaseCue meter{width:125px;height:8px;accent-color:#dc9bff}@media(max-width:820px){header .sub{display:none}.sessionRow,.modeGroup,#partGroup,.toolsGroup{gap:8px}.modeGroup select{max-width:145px}.sessionRow{padding:8px 0}.toolsGroup{margin-left:auto}.brand{font-size:24px}}
+#journal{width:min(530px,94vw);max-height:88dvh}#journal section+section{border-top:1px solid #413546;margin-top:19px;padding-top:5px}#journal h3{font-size:15px;margin:16px 0 10px}#journalSong{max-width:85%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#passageForm label{font-size:12px;color:#ccc0d3}#capturePosition{margin-left:5px;color:#ddaff0}#passageForm div{display:flex;gap:8px;margin-top:5px}#passageName{min-width:0;flex:1;background:#100d14;border:1px solid #48384f;border-radius:6px;padding:8px;color:inherit}.journalList{list-style:none;padding:0;margin:0;max-height:230px;overflow:auto}.journalList li{display:flex;gap:5px;align-items:center;padding:9px 0;border-bottom:1px solid #302636}.journalList li>div{flex:1;min-width:0}.journalList strong,.journalList small{display:block;overflow-wrap:anywhere}.journalList small{font:12px/1.5 "Segoe UI",sans-serif;letter-spacing:0;margin-top:3px}.journalList button{font-size:12px;padding:4px 8px}#journalStatus:empty{display:none}
+#countInCue{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);background:#201527e6;border:1px solid #866091;border-radius:12px;padding:12px 22px;color:#f9e7ff;font:22px Georgia,serif}
+#beatPosition{font:11px Consolas,monospace;color:#b6a7bf;margin-right:5px}@media(max-width:840px){#beatPosition{display:none}}
+#drawer{width:min(570px,94vw);max-height:88dvh}.libraryTabs{display:flex;gap:4px;border-bottom:1px solid #46374d;margin:12px 0 14px}.libraryTabs button{background:none;border:0;border-radius:0;border-bottom:2px solid transparent;color:#b9aebf}.libraryTabs button[aria-pressed=true]{border-bottom-color:#dba6ee;color:#f6dbff}.lessonOptions{display:flex;gap:16px}.lessonOptions select{color:inherit;border:1px solid #493950;background:#211927;border-radius:6px;padding:4px}.lessonOptions label{font-size:13px;color:#d7cbdc}#lessonList{max-height:49dvh;overflow:auto}#lessonList h3{font-size:13px;color:#ddc6e6;margin:14px 0 6px}.lessonGrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lessonGrid button{text-align:left;padding:10px}.lessonGrid strong,.lessonGrid span{display:block}.lessonGrid span{font-size:12px;line-height:1.4;color:#b9acbf;margin-top:4px}
+.librarySearch{display:flex;gap:8px;margin-bottom:12px}.librarySearch select{max-width:145px;color:inherit;background:#211b26;border:1px solid #48384f;border-radius:6px;padding:5px}.librarySearch #filter{margin:0;min-width:0}.fileRow{display:flex;align-items:stretch;gap:4px}.fileRow>button:first-child{flex:1;min-width:0}.fileRow .star,.fileRow .forget{padding:5px 9px}.fileRow .star[aria-pressed=true]{color:#e5baff}#moreFiles{margin-top:6px}
+.shortcuts{display:grid;grid-template-columns:1fr 1.1fr;gap:8px 12px;font-size:13px}.shortcuts dt{color:#c3b6cb}.shortcuts dd{margin:0}.shortcuts kbd{border:1px solid #483b50;border-radius:4px;background:#251e2a;padding:1px 5px}
+/* Keep the performance deck quiet so the piano roll carries the color. */
+header{height:55px;background:#121116;padding:0 clamp(16px,2.4vw,38px);gap:8px}
+header .brand{font-family:Georgia,serif;font-size:27px;margin-right:13px}
+#songName{border-left:1px solid #4b454d;padding-left:17px;color:#bcb6c0}
+header button{background:transparent;border:1px solid transparent;border-radius:4px;padding:6px 11px;color:#d4ced8}
+header #settingsBtn{border-color:#413c45;padding:6px 11px;margin-left:4px}
+footer{background:#171619;padding:0 clamp(14px,2.4vw,38px) 9px;border-color:#353038}
+.timeline{margin:11px 0 8px;gap:11px}.timeline input{height:3px}
+.deck{display:flex;flex-wrap:wrap;align-items:center;column-gap:20px;row-gap:7px;padding:3px 0}
+.deck .left,.deck .modeGroup,.deck #partGroup{gap:8px}.deck .left{flex-wrap:nowrap}
+.deck #play{background:#e9e1ed;border-color:#e9e1ed;color:#271a2e;border-radius:5px;min-width:78px;padding:7px 12px}
+.deck #restart{padding:6px 9px;border:0;background:none;font-size:19px}
+.deck .speed{font-size:12px;margin:0;color:#b7afbd}
+.deck select,#practiceTools summary{background:#211e24;color:#d8d1dc;border:1px solid #454048;border-radius:4px;padding:5px 7px;font-size:12px}
+.deck .modeGroup{border-left:1px solid #49404d;padding-left:16px}
+.deck .modes{border:0;background:none;border-radius:0;margin:0;padding:0;gap:2px}
+.deck .modes button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:6px 9px;color:#b6acbf;font-size:13px}
+.deck .modes button[aria-pressed=true]{color:#f3e8fa;border-color:#d8a5ee;background:none}
+.deck .toolsGroup{margin-left:auto}.deck #partGroup label{font-size:12px;color:#bbb2c1}
+.readouts{display:flex;justify-content:space-between;align-items:center;gap:8px}.readouts #beatPosition{margin-left:auto;white-space:nowrap}
+.readouts #score:not(:empty){margin:2px 0}.readouts .feedbackRow:not(:has(#score:empty)){padding-top:2px}
+#preferences{width:min(495px,95vw);padding:0;background:#1b191e;border:1px solid #49424e;border-radius:10px;overflow:hidden;max-height:92dvh}
+#preferences .dialogHead{padding:17px 21px 8px}#preferences h2{font:500 23px "Segoe UI",sans-serif;letter-spacing:-.6px}
+#settingNav{display:flex;gap:3px;padding:0 14px;border-bottom:1px solid #403a44}
+#settingNav button{padding:10px 8px;border:0;border-bottom:2px solid transparent;background:transparent;border-radius:0;font-size:13px;color:#b6adbd}
+#settingNav button[aria-pressed=true]{color:#f4e8fa;border-color:#dba6f1}
+.settingsScroll{padding:15px 21px 10px;max-height:calc(90dvh - 155px);min-height:min(290px,48dvh);overflow-y:auto}
+#controls fieldset{border:0;padding:0;margin:0;min-width:0}
+#controls legend{font:500 13px "Segoe UI",sans-serif;letter-spacing:0;text-transform:none;color:#d6cedb;padding:0;margin-bottom:9px}
+#controls label{min-height:37px;border-bottom:1px solid #332e36}#controls select{border-radius:4px}
+.styleGallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.styleTile{display:flex;flex-direction:column;align-items:center;padding:0 2px 6px;background:#121115;border:1px solid #3f3846;border-radius:5px;font-size:11px;color:#cfc5d5}
+.styleTile[aria-pressed=true]{border-color:#deaeee;color:#f9edff;background:#29212c}
+.styleTile canvas{position:static;width:100%;height:auto;touch-action:auto;pointer-events:none}
+#restore{margin:0 0 14px 21px;background:transparent;border-radius:4px;color:#c4bac9}
+#inputTools{display:flex;align-items:center;gap:8px}#deviceNotice:empty{display:none}
+#soundTools{margin:15px 0 0;font-size:13px;color:#d6cbdc}
+@media(max-width:760px){.deck{column-gap:10px}.deck .modeGroup{padding-left:8px}.deck .toolsGroup{margin-left:0}.readouts #beatPosition{display:none}header .brand{margin-right:3px}}
